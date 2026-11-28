@@ -273,8 +273,8 @@
                 <div class="item">
                     <h3>Clinical Time-Series &amp; Anomaly Detection (University of Manitoba)</h3>
                     <ul class="work-list">
-                        <li>Built standardized ingestion, sync, and QC pipelines for 100 Hz multi-channel ICU physiological data across 158 PHIA-compliant neurosurgical datasets (~1,400 patient-hours), and mentored 8 trainees on biosignal workflows.</li>
-                        <li>Developed a nonlinear state anomaly detection method (DASL; Patent Pending #64/158,894) for noisy ICU signals, achieving ~4 hours of early warning and dose-response tracking over standard threshold alarms.</li>
+                        <li>Built standardized ingestion, sync, and QC pipelines for 100 Hz multi-channel ICU physiological data across 158 PHIA-compliant neurosurgical datasets (~34k hours), and mentored 8 trainees on biosignal workflows.</li>
+                        <li>Adapted and expanded the DASL nonlinear state anomaly detector (Patent Pending #64/158,894) to noisy 100 Hz ICU signals, achieving ~4 hours of early warning and dose-response tracking over standard threshold alarms.</li>
                         <li>Architected and shipped SPARC (CIPO Copyright #1248739), a standalone visualization and annotation tool used by 12 clinicians (&gt;80k labeled events), leading a small dev team to render 90M+ rows under 4 GB active RAM.</li>
                         <li>Led technical discovery across 36 clinical and medtech stakeholders (with Mitacs Lab-to-Market support), turning prototypes into patent disclosures and 13 pilot or collaboration inquiries.</li>
                     </ul>
@@ -283,24 +283,31 @@
                 <div class="item">
                     <h3>Data-Efficient Medical ML (Datumology / North Forge)</h3>
                     <ul class="work-list">
-                        <li>Built a statistical generative augmentation method for brain CT anomaly segmentation in MONAI, matching baseline performance using 50% less training data and 50% smaller models.</li>
-                        <li>Completed early-stage IP and regulatory scoping through North Forge, established a hospital collaboration MOU, and secured follow-on R&amp;D funding at the University of Manitoba.</li>
+                        <li>Built the initial zero-shot DASL anomaly detector for medical imaging to support data augmentation and model grounding, then carried the framework into follow-on R&amp;D at the University of Manitoba.</li>
+                        <li>Designed per-sample generative augmentation for brain CT anomaly segmentation in MONAI, matching UNet and SegResNet Dice scores with 50% less data and parameters while keeping KL divergence stable across inputs, intermediate layers, and logits under noise perturbations.</li>
+                        <li>Completed early-stage IP scoping through North Forge and signed an MOU with a U of T-affiliated hospital.</li>
                     </ul>
                 </div>
 
                 <div class="item">
-                    <h3>EEG SaMD &amp; Closed-Loop Systems (NeuroCatch &amp; U of T)</h3>
+                    <h3>EEG SaMD &amp; Validation (NeuroCatch)</h3>
                     <ul class="work-list">
-                        <li>At NeuroCatch, investigated field performance gaps in an FDA- and Health Canada-cleared EEG SaMD and built backend signal-processing updates that raised detection accuracy above 92% across concussion, sleep, and healthy cohorts.</li>
-                        <li>Codified clinical ERP criteria (P300, N100, N400) into deterministic scoring rules for reproducible validation, and audited validation pipelines with software and QA teams to catch ground-truth and circularity issues.</li>
-                        <li>During my PhD at the University of Toronto and Holland Bloorview, built a real-time closed-loop EEG BCI (~75% mean online accuracy, 93% peak; N=10) and a passive speech-perception training method to reduce calibration burden and labeling effort.</li>
+                        <li>Investigated customer-reported chance-level detection failures in an FDA- and Health Canada-cleared EEG SaMD and built backend signal-processing updates reaching &gt;92% accuracy across concussion, sleep, and healthy cohorts.</li>
+                        <li>Codified clinical ERP criteria (P300, N100, N400) into deterministic scoring rules for reproducible validation, and audited validation pipelines with software and QA teams to catch ground-truth flaws and circular true-negative assumptions.</li>
+                    </ul>
+                </div>
+
+                <div class="item">
+                    <h3>Closed-Loop &amp; Low-Data BCIs (University of Toronto)</h3>
+                    <ul class="work-list">
+                        <li>Built a real-time 3-class closed-loop EEG BCI (2 active tokens + rest) using xDAWN spatial filters and Riemannian features (~75% mean online accuracy, 93% peak) and an audio-based passive speech-perception method to reduce calibration load and data scarcity.</li>
                     </ul>
                 </div>
 
                 <div class="item">
                     <h3>Technical Advisory</h3>
                     <ul class="work-list">
-                        <li>Advised strategy and product teams (McKinsey &amp; Co., De:Mind, Card79) as a subject matter expert on biosignal sensor limits, signal reliability, and commercial neurotechnology feasibility.</li>
+                        <li>Advised strategy and product teams (McKinsey &amp; Co., De:Mind, Card79) as a subject matter expert on biosignal sensor limits, signal reliability, and commercial neurotechnology feasibility to inform investment and product decisions.</li>
                     </ul>
                 </div>
             </section>
