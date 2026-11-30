@@ -257,11 +257,11 @@
             </div>
 
             <div class="profile-content">
-                <h1>Jay Moon, PhD</h1>
+                <h1>Jay (Jaewoong) Moon, PhD</h1>
                 <p class="subtitle">Applied Scientist | Biosignals & Algorithms</p>
                 <div id="about">
-                    <p>I am an applied scientist and biomedical engineer focused on turning noisy biosignal and time-series data into reliable clinical algorithms and software tools. My work spans EEG, ICU monitoring, and medical imaging where real-world signal drift and data scarcity break standard models.</p>
-                    <p>At the University of Manitoba (Section of Neurosurgery), I build standardized ICU data pipelines, lead software tooling (SPARC), and develop anomaly detection methods (DASL). Across commercial SaMD, early-stage medical AI, and technical advisory, I focus on practical signal reliability and honest validation.</p>
+                    <p>I am an applied scientist and biomedical engineer focused on turning noisy biosignal and time-series data into reliable clinical algorithms and software tools. My work spans EEG, neuro-ICU monitoring, and medical imaging where real-world signal drift and data scarcity break standard models.</p>
+                    <p>At the University of Manitoba (Section of Neurosurgery), I build standardized ICU data pipelines, architect clinical annotation software, and develop personalized physiological anomaly detection methods. Across commercial SaMD, early-stage medical AI, and technical advisory, I focus on practical signal reliability and honest validation.</p>
                 </div>
             </div>
         </header>
@@ -273,41 +273,42 @@
                 <div class="item">
                     <h3>Clinical Time-Series &amp; Anomaly Detection (University of Manitoba)</h3>
                     <ul class="work-list">
-                        <li>Built standardized ingestion, sync, and QC pipelines for 100 Hz multi-channel ICU physiological data across 158 PHIA-compliant neurosurgical datasets (~34k hours), and mentored 8 trainees on biosignal workflows.</li>
-                        <li>Adapted and expanded the DASL nonlinear state anomaly detector (Patent Pending #64/158,894) to noisy 100 Hz ICU signals, achieving ~4 hours of early warning and dose-response tracking over standard threshold alarms.</li>
-                        <li>Architected and shipped SPARC (CIPO Copyright #1248739), a standalone visualization and annotation tool used by 12 clinicians (&gt;80k labeled events), leading a small dev team to render 90M+ rows under 4 GB active RAM.</li>
-                        <li>Led technical discovery across 36 clinical and medtech stakeholders (with Mitacs Lab-to-Market support), turning prototypes into patent disclosures and 13 pilot or collaboration inquiries.</li>
+                        <li>Built standardized ingestion, sync, and QC pipelines for 100 Hz multimodal neuro-ICU waveforms (ICP, ABP, NIRS, EEG) across 158 privacy-compliant TBI datasets (~34,000 hours).</li>
+                        <li>Architected and delivered copyrighted standalone annotation software actively used by 12 clinicians and researchers (&gt;80,000 labeled physiological events); led a 3-person team using Apache Arrow zero-copy state synchronization to render &gt;90M rows under 4 GB RAM (&lt;1s latency), and co-supervised 5 graduate and 3 undergraduate researchers.</li>
+                        <li>Developed a patent-pending algorithm for personalized, real-time physiologic state phenotyping under low data and compute scenarios, achieving ~4-hour prognostic lead time and superior treatment-response tracking over threshold alarms.</li>
+                        <li>Secured Mitacs Lab-to-Market funding and led discovery across 36 clinical and industry stakeholders; co-authored translational grants and 2 IP disclosures, generating 13 pilot and Tier-1 medtech R&amp;D leads.</li>
                     </ul>
                 </div>
 
                 <div class="item">
                     <h3>Data-Efficient Medical ML (Datumology / North Forge)</h3>
                     <ul class="work-list">
-                        <li>Built the initial zero-shot DASL anomaly detector for medical imaging to support data augmentation and model grounding, then carried the framework into follow-on R&amp;D at the University of Manitoba.</li>
-                        <li>Designed per-sample generative augmentation for brain CT anomaly segmentation in MONAI, matching UNet and SegResNet Dice scores with 50% less data and parameters while keeping KL divergence stable across inputs, intermediate layers, and logits under noise perturbations.</li>
-                        <li>Completed early-stage IP scoping through North Forge and signed an MOU with a U of T-affiliated hospital.</li>
+                        <li>Engineered an initial zero-shot anomaly detection prototype for medical imaging to ground generative augmentation, paired with early-stage IP scoping at North Forge; executed a research partnership with a U of T-affiliated hospital and transitioned core IP into clinical R&amp;D at the University of Manitoba.</li>
+                        <li>Designed per-sample generative augmentation for brain CT anomaly quantification in MONAI, matching UNet and SegResNet baseline Dice scores with 50% less data and parameters.</li>
+                        <li>Evaluated out-of-distribution (OOD) robustness of brain CT segmentation models under increasing noise perturbations, tracking feature-space stability and Dice performance.</li>
                     </ul>
                 </div>
 
                 <div class="item">
                     <h3>EEG SaMD &amp; Validation (NeuroCatch)</h3>
                     <ul class="work-list">
-                        <li>Investigated customer-reported chance-level detection failures in an FDA- and Health Canada-cleared EEG SaMD and built backend signal-processing updates reaching &gt;92% accuracy across concussion, sleep, and healthy cohorts.</li>
-                        <li>Codified clinical ERP criteria (P300, N100, N400) into deterministic scoring rules for reproducible validation, and audited validation pipelines with software and QA teams to catch ground-truth flaws and circular true-negative assumptions.</li>
+                        <li>Remediated chance-level detection failures caused by shifting reference frames and signal non-stationarity in an FDA- and Health Canada-cleared EEG SaMD, raising cross-cohort accuracy to &gt;92%.</li>
+                        <li>Codified clinical ERP criteria (P300, N100, N400) into deterministic scoring rules for reproducible "silver-standard" validation, and audited pipelines to uncover ground-truth flaws and circular true-negative assumptions, authoring technical risk reports to guide remediation.</li>
                     </ul>
                 </div>
 
                 <div class="item">
                     <h3>Closed-Loop &amp; Low-Data BCIs (University of Toronto)</h3>
                     <ul class="work-list">
-                        <li>Built a real-time 3-class closed-loop EEG BCI (2 active tokens + rest) using xDAWN spatial filters and Riemannian features (~75% mean online accuracy, 93% peak) and an audio-based passive speech-perception method to reduce calibration load and data scarcity.</li>
+                        <li>Designed a low-burden passive speech-perception paradigm to address data scarcity in thought-decoding BCIs, improving spectral SNR and boosting downstream accuracy from ~42% (baseline) to 80%.</li>
+                        <li>Built an end-to-end 3-class closed-loop EEG pipeline (preprocessing, xDAWN spatial filtering, and Riemannian classification), achieving ~75% mean online accuracy (93% peak) with live feedback.</li>
                     </ul>
                 </div>
 
                 <div class="item">
                     <h3>Technical Advisory</h3>
                     <ul class="work-list">
-                        <li>Advised strategy and product teams (McKinsey &amp; Co., De:Mind, Card79) as a subject matter expert on biosignal sensor limits, signal reliability, and commercial neurotechnology feasibility to inform investment and product decisions.</li>
+                        <li>Advised strategy and product teams (McKinsey &amp; Co., De:Mind, Card79) on technical feasibility and biosignal bottlenecks, informing commercial neurotechnology investment and product decisions.</li>
                     </ul>
                 </div>
             </section>
@@ -421,8 +422,16 @@
                         <span class="award-year">2020</span>
                     </li>
                     <li class="award-item">
+                        <span class="award-title">KITE-Toronto Rehabilitation Research Training Award</span>
+                        <span class="award-year">2019</span>
+                    </li>
+                    <li class="award-item">
                         <span class="award-title">Margaret & Howard Gamble Grant - Cerebral Palsy</span>
-                        <span class="award-year">2020</span>
+                        <span class="award-year">2018</span>
+                    </li>
+                    <li class="award-item">
+                        <span class="award-title">Lee Kyung-Suk Scholarship - AKCSE</span>
+                        <span class="award-year">2018</span>
                     </li>
                 </ul>
             </section>
