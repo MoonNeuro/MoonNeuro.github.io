@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jay Moon, PhD | Applied Scientist | Biosignals & Algorithms</title>
-    <meta name="description" content="Portfolio of Jay Moon, PhD - Applied Scientist & Computational Neuroscientist.">
+    <title>Jay Moon, PhD | Applied Scientist | Biosignals &amp; Algorithms</title>
+    <meta name="description" content="Portfolio of Jay Moon, PhD, Applied Scientist in biosignals, neural decoding, and algorithm validation.">
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-0GTE22D6LJ"></script>
     <script>
@@ -15,171 +15,289 @@
     gtag('config', 'G-0GTE22D6LJ');
     </script>
     <style>
-        /* Minimalist, typography-driven CSS */
         :root {
-            --bg-color: #fcfcfc;
-            --text-main: #111111;
-            --text-muted: #666666;
-            --link-color: #111111;
-            --link-hover: #999999;
+            --bg-page: #f5f7f8;
+            --bg-card: #ffffff;
+            --text-primary: #14171a;
+            --text-secondary: #4e5861;
+            --text-muted: #6c7680;
+            --border-subtle: #e3e8ec;
+            --pill-bg: #e9eff3;
+            --pill-text: #22303c;
+            --link-color: #14171a;
+            --link-hover: #52606d;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
         }
 
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: var(--bg-color);
-            color: var(--text-main);
-            line-height: 1.6;
+            background-color: var(--bg-page);
+            color: var(--text-primary);
+            line-height: 1.65;
             margin: 0;
-            padding: 8vh 5vw 12vh 5vw; /* Added a bit more bottom padding since we removed the footer */
+            padding: 0 20px 88px 20px;
             -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
         }
 
-        .container {
-            max-width: 700px;
+        .topbar-wrap {
+            background-color: var(--bg-card);
+            border-bottom: 1px solid var(--border-subtle);
+            margin-bottom: 36px;
+        }
+
+        .topbar {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 14px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .site-brand {
+            font-weight: 600;
+            font-size: 0.98rem;
+            color: var(--text-primary);
+            text-decoration: none;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 20px;
+            font-size: 0.92rem;
+            flex-wrap: wrap;
+        }
+
+        .nav-menu a {
+            color: var(--text-secondary);
+            text-decoration: none;
+        }
+
+        .nav-menu a:hover {
+            color: var(--text-primary);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+
+        .page {
+            max-width: 820px;
             margin: 0 auto;
         }
 
-        /* Flexbox container for Profile Sidebar + Bio */
-        .profile-container {
-            display: flex;
-            align-items: flex-start;
-            gap: 2.5rem; 
-            margin-bottom: 4rem;
+        .card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            padding: 28px 32px;
+            margin-bottom: 24px;
+            box-shadow: 0 1px 2px rgba(16, 24, 40, 0.03);
         }
 
-        .profile-sidebar {
+        .profile-top {
+            display: flex;
+            align-items: flex-start;
+            gap: 28px;
+        }
+
+        .profile-aside {
+            width: 168px;
+            flex-shrink: 0;
             display: flex;
             flex-direction: column;
-            gap: 1rem; /* Space between photo and links */
-            flex-shrink: 0;
-            width: 180px; 
+            gap: 10px;
         }
 
         .profile-img {
-            width: 180px;  
-            height: 230px; 
-            border-radius: 16px; 
+            width: 168px;
+            height: 214px;
+            border-radius: 12px;
             object-fit: cover;
             object-position: top;
-            border: 1px solid #eaeaea;
+            border: 1px solid var(--border-subtle);
+        }
+
+        .profile-location {
+            font-size: 0.86rem;
+            color: var(--text-muted);
         }
 
         .profile-links {
             display: flex;
-            gap: 1rem;
-            font-size: 0.95rem;
-            justify-content: flex-start;
+            gap: 12px;
+            font-size: 0.9rem;
+            flex-wrap: wrap;
         }
 
-        .profile-content {
+        .profile-main {
             flex: 1;
+            min-width: 0;
         }
 
         h1 {
-            font-size: 2rem;
-            font-weight: 600;
-            margin: 0 0 0.2rem 0;
+            font-size: 1.95rem;
+            font-weight: 650;
             letter-spacing: -0.02em;
-            line-height: 1.1;
+            line-height: 1.15;
+            margin: 0 0 6px 0;
         }
 
         .subtitle {
-            font-size: 1.05rem;
-            color: var(--text-muted);
-            margin: 0 0 1.2rem 0;
+            font-size: 1.02rem;
+            color: var(--text-secondary);
+            margin: 0 0 16px 0;
         }
 
-        section {
-            margin-bottom: 4rem;
+        .bio p {
+            margin: 0 0 12px 0;
+            font-size: 0.97rem;
+        }
+
+        .bio p:last-child {
+            margin-bottom: 0;
+        }
+
+        .tags-wrap {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 18px;
+        }
+
+        .tag-pill {
+            display: inline-block;
+            background-color: var(--pill-bg);
+            color: var(--pill-text);
+            font-size: 0.86rem;
+            font-weight: 500;
+            padding: 5px 12px;
+            border-radius: 999px;
+            line-height: 1.3;
         }
 
         h2 {
-            font-size: 1.1rem;
+            font-size: 1.15rem;
             font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            margin-bottom: 1.5rem;
-            color: var(--text-muted);
-            border-bottom: 1px solid #eaeaea;
-            padding-bottom: 0.5rem;
+            letter-spacing: -0.01em;
+            margin: 0 0 18px 0;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border-subtle);
         }
 
-        h3 {
-            font-size: 1.1rem;
+        .edu-list {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .edu-box {
+            padding: 14px 16px;
+            border: 1px solid var(--border-subtle);
+            border-radius: 10px;
+            background-color: #fbfcfd;
+        }
+
+        .edu-title {
             font-weight: 600;
-            margin: 0 0 0.2rem 0;
+            font-size: 0.95rem;
+            margin: 0 0 2px 0;
         }
 
-        p {
-            margin: 0 0 1.2rem 0;
+        .edu-meta {
+            font-size: 0.88rem;
+            color: var(--text-secondary);
         }
 
-        p:last-child {
-            margin-bottom: 0;
+        .role-block {
+            padding: 18px 0;
+            border-bottom: 1px solid var(--border-subtle);
         }
 
-        .item {
-            margin-bottom: 2rem;
+        .role-block:first-of-type {
+            padding-top: 2px;
         }
 
-        ul.work-list {
-            list-style-type: disc;
-            padding-left: 1.2rem;
-            margin-top: 0.6rem;
+        .role-block:last-of-type {
+            border-bottom: none;
+            padding-bottom: 0;
         }
 
-        ul.work-list li {
-            margin-bottom: 0.6rem;
+        .role-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 12px;
+            flex-wrap: wrap;
         }
 
-        ul.work-list li:last-child {
-            margin-bottom: 0;
-        }
-
-        a {
-            color: var(--link-color);
-            text-decoration: underline;
-            text-decoration-thickness: 1px;
-            text-underline-offset: 2px;
-            transition: color 0.2s ease, text-decoration-color 0.2s ease;
-        }
-
-        a:hover {
-            color: var(--link-hover);
-            text-decoration-color: var(--link-hover);
-        }
-
-        ul {
-            list-style-type: none;
-            padding: 0;
+        .role-title {
+            font-size: 1.02rem;
+            font-weight: 600;
             margin: 0;
-        } 
-        .paper-title {
-            font-weight: 500;
-            display: inline-block;
-            text-wrap: pretty; 
         }
-        .pub-category {
-            margin-top: 2.2rem;
-        }
-        .pub-category:first-of-type {
-            margin-top: 0;
-        }
-        .pub-category h3 {
-            font-style: italic;
-        }
-        ul.publications-list li {
-            font-size: 0.8rem;
-            line-height:1.5;
-            margin-bottom: 1.5rem;
 
+        .role-period {
+            font-size: 0.86rem;
+            color: var(--text-muted);
+            white-space: nowrap;
+        }
+
+        .role-org {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin: 2px 0 10px 0;
+        }
+
+        .role-story {
+            margin: 0;
+            font-size: 0.95rem;
+            color: var(--text-primary);
         }
 
         .scholar-link {
             display: inline-block;
-            margin-bottom: 2rem;
-            font-size: 0.95rem;
+            margin-bottom: 16px;
+            font-size: 0.92rem;
+        }
+
+        .pub-section {
+            margin-top: 20px;
+        }
+
+        .pub-section:first-of-type {
+            margin-top: 0;
+        }
+
+        .pub-section h3 {
+            font-size: 0.96rem;
+            font-style: italic;
+            font-weight: 600;
+            margin: 0 0 12px 0;
+            color: var(--text-primary);
+        }
+
+        ul.pub-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        ul.pub-list li {
+            font-size: 0.86rem;
+            line-height: 1.55;
+            margin-bottom: 12px;
+        }
+
+        ul.pub-list li:last-child {
+            margin-bottom: 0;
         }
 
         .paper-title {
@@ -188,25 +306,22 @@
 
         .paper-journal {
             font-style: italic;
-            color: var(--text-muted);
+            color: var(--text-secondary);
         }
 
         .award-item {
             display: flex;
             justify-content: space-between;
             align-items: baseline;
-            margin-bottom: 0.8rem;
-            border-bottom: 1px dashed #f0f0f0;
-            padding-bottom: 0.4rem;
+            gap: 16px;
+            padding: 9px 0;
+            border-bottom: 1px dashed #e6eaee;
+            font-size: 0.92rem;
         }
 
         .award-item:last-child {
             border-bottom: none;
-        }
-
-        .award-title {
-            font-weight: 500;
-            padding-right: 1rem;
+            padding-bottom: 0;
         }
 
         .award-year {
@@ -215,111 +330,177 @@
             flex-shrink: 0;
         }
 
-        /* Responsive adjustment for small screens */
-        @media (max-width: 550px) {
-            .profile-container {
+        a {
+            color: var(--link-color);
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 2px;
+        }
+
+        a:hover {
+            color: var(--link-hover);
+        }
+
+        @media (max-width: 660px) {
+            .card {
+                padding: 20px;
+            }
+
+            .profile-top {
                 flex-direction: column;
-                gap: 1.5rem;
-                align-items: center; 
-            }
-            .profile-sidebar {
                 align-items: center;
+                gap: 18px;
             }
+
+            .profile-aside {
+                align-items: center;
+                text-align: center;
+                width: 100%;
+            }
+
             .profile-links {
                 justify-content: center;
             }
-            .profile-content {
-                text-align: center; 
+
+            .profile-main {
+                text-align: center;
             }
-            #about {
-                text-align: left; 
+
+            .bio {
+                text-align: left;
             }
+
+            .tags-wrap {
+                justify-content: center;
+            }
+
+            .edu-list {
+                grid-template-columns: 1fr;
+            }
+
             .award-item {
                 flex-direction: column;
-            }
-            .award-year {
-                font-size: 0.9em;
-                margin-top: 0.2rem;
+                gap: 2px;
             }
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        
-        <header class="profile-container">
-            <div class="profile-sidebar">
-                <img src="img3.jpg" alt="Jay Moon, PhD" class="profile-img" onerror="this.style.display='none'">
-                <div class="profile-links">
-                    <a href="#" id="contact-link" data-user="dr.jm137" data-domain="gmail.com">Email</a>
-                    <a href="https://www.linkedin.com/in/moonneuro/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                </div>
+    <div class="topbar-wrap">
+        <nav class="topbar" aria-label="Primary">
+            <a href="#top" class="site-brand">Jay Moon, PhD</a>
+            <div class="nav-menu">
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#publications">Publications</a>
+                <a href="#awards">Awards</a>
             </div>
+        </nav>
+    </div>
 
-            <div class="profile-content">
-                <h1>Jay (Jaewoong) Moon, PhD</h1>
-                <p class="subtitle">Applied Scientist | Biosignals & Algorithms</p>
-                <div id="about">
-                    <p>I am an applied scientist and biomedical engineer focused on turning noisy biosignal and time-series data into reliable clinical algorithms and software tools. My work spans EEG, neuro-ICU monitoring, and medical imaging where real-world signal drift and data scarcity break standard models.</p>
-                    <p>At the University of Manitoba (Section of Neurosurgery), I build standardized ICU data pipelines, architect clinical annotation software, and develop personalized physiological anomaly detection methods. Across commercial SaMD, early-stage medical AI, and technical advisory, I focus on practical signal reliability and honest validation.</p>
+    <div class="page" id="top">
+        <header class="card" id="about">
+            <div class="profile-top">
+                <div class="profile-aside">
+                    <img src="img3.jpg" alt="Jay Moon, PhD" class="profile-img" onerror="this.style.display='none'">
+                    <div class="profile-location">Winnipeg, MB, Canada</div>
+                    <div class="profile-links">
+                        <a href="#" id="contact-link" data-user="dr.jm137" data-domain="gmail.com">Email</a>
+                        <a href="https://www.linkedin.com/in/moonneuro/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    </div>
+                </div>
+
+                <div class="profile-main">
+                    <h1>Jay (Jaewoong) Moon, PhD</h1>
+                    <p class="subtitle">Applied Scientist | Biosignals, Neural Decoding &amp; Algorithm Validation</p>
+                    <div class="bio">
+                        <p>I work on messy physiological signals and clinical data, building practical algorithms and tools that hold up outside clean lab datasets. My background spans neuro-ICU waveforms, EEG and brain-computer interfaces, medical imaging under data limits, and technical advisory.</p>
+                        <p>Across hospital R&amp;D, commercial neurotech, early-stage prototyping, and consulting, I focus on signal reliability, honest validation, and clear choices about what works in real practice.</p>
+                    </div>
+                    <div class="tags-wrap" aria-label="Key areas">
+                        <span class="tag-pill">Biosignal algorithms</span>
+                        <span class="tag-pill">Physiological time-series</span>
+                        <span class="tag-pill">Brain-computer interfaces</span>
+                        <span class="tag-pill">Neural decoding</span>
+                        <span class="tag-pill">Computational neuroscience</span>
+                        <span class="tag-pill">Algorithm validation</span>
+                        <span class="tag-pill">Clinical neuro-monitoring</span>
+                    </div>
                 </div>
             </div>
         </header>
 
+        <section class="card" id="education">
+            <h2>Education</h2>
+            <div class="edu-list">
+                <div class="edu-box">
+                    <div class="edu-title">PhD in Biomedical Engineering</div>
+                    <div class="edu-meta">University of Toronto, Toronto, ON (2017 to 2022)</div>
+                </div>
+                <div class="edu-box">
+                    <div class="edu-title">BSc (Honours) in Life Sciences (Neuroscience)</div>
+                    <div class="edu-meta">Queen's University, Kingston, ON (2012 to 2017)</div>
+                </div>
+            </div>
+        </section>
+
         <main>
-            <section id="work">
-                <h2>Selected Work</h2>
-                
-                <div class="item">
-                    <h3>Clinical Time-Series &amp; Anomaly Detection (University of Manitoba)</h3>
-                    <ul class="work-list">
-                        <li>Built standardized ingestion, sync, and QC pipelines for 100 Hz multimodal neuro-ICU waveforms (ICP, ABP, NIRS, EEG) across 158 privacy-compliant TBI datasets (~34,000 hours).</li>
-                        <li>Architected and delivered copyrighted standalone annotation software actively used by 12 clinicians and researchers (&gt;80,000 labeled physiological events); led a 3-person team using Apache Arrow zero-copy state synchronization to render &gt;90M rows under 4 GB RAM (&lt;1s latency), and co-supervised 5 graduate and 3 undergraduate researchers.</li>
-                        <li>Developed a patent-pending algorithm for personalized, real-time physiologic state phenotyping under low data and compute scenarios, achieving ~4-hour prognostic lead time and superior treatment-response tracking over threshold alarms.</li>
-                        <li>Secured Mitacs Lab-to-Market funding and led discovery across 36 clinical and industry stakeholders; co-authored translational grants and 2 IP disclosures, generating 13 pilot and Tier-1 medtech R&amp;D leads.</li>
-                    </ul>
-                </div>
+            <section class="card" id="experience">
+                <h2>Experience</h2>
 
-                <div class="item">
-                    <h3>Data-Efficient Medical ML (Datumology / North Forge)</h3>
-                    <ul class="work-list">
-                        <li>Engineered an initial zero-shot anomaly detection prototype for medical imaging to ground generative augmentation, paired with early-stage IP scoping at North Forge; executed a research partnership with a U of T-affiliated hospital and transitioned core IP into clinical R&amp;D at the University of Manitoba.</li>
-                        <li>Designed per-sample generative augmentation for brain CT anomaly quantification in MONAI, matching UNet and SegResNet baseline Dice scores with 50% less data and parameters.</li>
-                        <li>Evaluated out-of-distribution (OOD) robustness of brain CT segmentation models under increasing noise perturbations, tracking feature-space stability and Dice performance.</li>
-                    </ul>
-                </div>
+                <article class="role-block">
+                    <div class="role-head">
+                        <h3 class="role-title">Applied Research Scientist (Postdoctoral Fellow)</h3>
+                        <span class="role-period">Mar 2025 to Present</span>
+                    </div>
+                    <p class="role-org">University of Manitoba, Health Sciences Centre (Section of Neurosurgery), Winnipeg, MB</p>
+                    <p class="role-story">Working inside a neurosurgery group means dealing with continuous, artifact-heavy ICU waveforms where signal dropouts, baseline shifts, and clinical context shape every model decision. I build standardized ingestion and quality-control pipelines across roughly 34,000 hours of 100 Hz multimodal TBI data, maintain standalone annotation software used by clinicians and researchers to label events quickly, and develop a low-compute probabilistic detector for tracking physiological state and lead time. I also co-mentor graduate and undergraduate students, support IP filings, and talk with clinicians and medtech teams about where tools fit in practice.</p>
+                </article>
 
-                <div class="item">
-                    <h3>EEG SaMD &amp; Validation (NeuroCatch)</h3>
-                    <ul class="work-list">
-                        <li>Remediated chance-level detection failures caused by shifting reference frames and signal non-stationarity in an FDA- and Health Canada-cleared EEG SaMD, raising cross-cohort accuracy to &gt;92%.</li>
-                        <li>Codified clinical ERP criteria (P300, N100, N400) into deterministic scoring rules for reproducible "silver-standard" validation, and audited pipelines to uncover ground-truth flaws and circular true-negative assumptions, authoring technical risk reports to guide remediation.</li>
-                    </ul>
-                </div>
+                <article class="role-block">
+                    <div class="role-head">
+                        <h3 class="role-title">Founder &amp; Lead Scientist</h3>
+                        <span class="role-period">Nov 2023 to Mar 2025</span>
+                    </div>
+                    <p class="role-org">Datumology (North Forge Incubator), Winnipeg, MB</p>
+                    <p class="role-story">I started Datumology to test data-efficient and probabilistic methods when labeled medical data is scarce and imaging conditions shift. Rather than stopping at benchmark numbers, I looked closely at augmentation trade-offs, noise perturbations, and how models behave away from clean test sets. Customer and clinical conversations helped clarify where the work had real traction, leading to moving core IP into clinical R&amp;D at the University of Manitoba.</p>
+                </article>
 
-                <div class="item">
-                    <h3>Closed-Loop &amp; Low-Data BCIs (University of Toronto)</h3>
-                    <ul class="work-list">
-                        <li>Designed a low-burden passive speech-perception paradigm to address data scarcity in thought-decoding BCIs, improving spectral SNR and boosting downstream accuracy from ~42% (baseline) to 80%.</li>
-                        <li>Built an end-to-end 3-class closed-loop EEG pipeline (preprocessing, xDAWN spatial filtering, and Riemannian classification), achieving ~75% mean online accuracy (93% peak) with live feedback.</li>
-                    </ul>
-                </div>
+                <article class="role-block">
+                    <div class="role-head">
+                        <h3 class="role-title">Computational Neuroscientist</h3>
+                        <span class="role-period">Feb 2022 to Sep 2023</span>
+                    </div>
+                    <p class="role-org">NeuroCatch, Health Tech Connex, Surrey, BC (Remote)</p>
+                    <p class="role-story">Working on a cleared EEG Software as a Medical Device showed how shifting reference frames and signal non-stationarity can quietly degrade accuracy across cohorts. Much of my work went into tracing why detection broke down, turning ERP scoring criteria into repeatable evaluation checks, auditing validation setups for circular assumptions or ground-truth flaws, and writing clear technical risk reports so the team could fix underlying issues.</p>
+                </article>
 
-                <div class="item">
-                    <h3>Technical Advisory</h3>
-                    <ul class="work-list">
-                        <li>Advised strategy and product teams (McKinsey &amp; Co., De:Mind, Card79) on technical feasibility and biosignal bottlenecks, informing commercial neurotechnology investment and product decisions.</li>
-                    </ul>
-                </div>
+                <article class="role-block">
+                    <div class="role-head">
+                        <h3 class="role-title">Neurotechnology Subject Matter Expert (SME)</h3>
+                        <span class="role-period">Jan 2021 to Nov 2023</span>
+                    </div>
+                    <p class="role-org">Independent Technical Consulting, Remote</p>
+                    <p class="role-story">For strategy and product teams, including McKinsey &amp; Co., De:Mind, and Card79, I helped separate realistic biosignal and neurotech capabilities from optimistic roadmaps. That meant explaining sensor noise, signal quality limits, and validation hurdles plainly so teams could judge technical bottlenecks and commercial fit without surprises.</p>
+                </article>
+
+                <article class="role-block">
+                    <div class="role-head">
+                        <h3 class="role-title">Doctoral Researcher (Biomedical Engineering)</h3>
+                        <span class="role-period">Sep 2017 to Sep 2022</span>
+                    </div>
+                    <p class="role-org">University of Toronto &amp; Holland Bloorview Kids Rehabilitation Hospital, Toronto, ON</p>
+                    <p class="role-story">My doctoral research focused on brain-computer interfaces where long calibration sessions and noisy EEG make standard systems hard to use. I designed lower-burden paradigms to improve signal quality under limited data and built closed-loop pipelines spanning preprocessing, spatial filtering, and classification to test performance under live feedback rather than offline alone.</p>
+                </article>
             </section>
 
-            <section id="publications">
+            <section class="card" id="publications">
                 <h2>Selected Works</h2>
-                <a href="https://scholar.google.ca/citations?hl=en&user=83l4E0QAAAAJ&view_op=list_works&authuser=1&sortby=pubdate" class="scholar-link" target="_blank" rel="noopener noreferrer">Google Scholar &rarr;</a>
+                <a href="https://scholar.google.ca/citations?hl=en&amp;user=83l4E0QAAAAJ&amp;view_op=list_works&amp;authuser=1&amp;sortby=pubdate" class="scholar-link" target="_blank" rel="noopener noreferrer">Google Scholar &rarr;</a>
 
-                <div class="pub-category">
-                    <h3>Patents & Intellectual Property</h3>
-                    <ul class="publications-list">
+                <div class="pub-section">
+                    <h3>Patents &amp; Intellectual Property</h3>
+                    <ul class="pub-list">
                         <li>
                             <span class="paper-title">Probabilistic Signal Anomaly Detector (DASL Framework) &amp; Spatiotemporally Agnostic Research Canvas (SPARC).</span><br>
                             <strong>Moon, J.</strong>, &amp; <strong>Zeiler, F. A.</strong> (2026). <span class="paper-journal">US Provisional Patent Application No. 64/158,894 &amp; CIPO Software Copyright Registration No. 1248739</span> (Disclosed to University of Manitoba Technology Transfer Office).
@@ -327,119 +508,115 @@
                     </ul>
                 </div>
 
-                <div class="pub-category">
+                <div class="pub-section">
                     <h3>Selected Journal Articles</h3>
-                    <ul class="publications-list">
+                    <ul class="pub-list">
                         <li>
                             <a href="https://doi.org/10.1142/S012906572350048X" target="_blank" rel="noopener noreferrer" class="paper-title">Online Ternary Classification of Covert Speech by Leveraging the Passive Perception of Speech.</a><br>
-                            <strong>Moon, J.</strong>, & Chau, T. (2023). <span class="paper-journal">International Journal of Neural Systems</span>, 33(09), 2350048.
+                            <strong>Moon, J.</strong>, &amp; Chau, T. (2023). <span class="paper-journal">International Journal of Neural Systems</span>, 33(09), 2350048.
                         </li>
                         <li>
                             <a href="https://doi.org/10.1016/j.specom.2023.01.007" target="_blank" rel="noopener noreferrer" class="paper-title">Shared and task-specific phase coding characteristics of gamma- and theta-bands in speech perception and covert speech.</a><br>
-                            <strong>Moon, J.</strong>, & Chau, T. (2023). <span class="paper-journal">Speech Communication</span>, 147, 63–73.
+                            <strong>Moon, J.</strong>, &amp; Chau, T. (2023). <span class="paper-journal">Speech Communication</span>, 147, 63 to 73.
                         </li>
                         <li>
                             <a href="https://doi.org/10.1016/j.brainres.2022.147778" target="_blank" rel="noopener noreferrer" class="paper-title">A comparison and classification of oscillatory characteristics in speech perception and covert speech.</a><br>
-                            <strong>Moon, J.</strong>, Orlandi, S., & Chau, T. (2022). <span class="paper-journal">Brain Research</span>, 1781, 147778.
+                            <strong>Moon, J.</strong>, Orlandi, S., &amp; Chau, T. (2022). <span class="paper-journal">Brain Research</span>, 1781, 147778.
                         </li>
                         <li>
                             <a href="https://doi.org/10.1371/journal.pone.0194137" target="_blank" rel="noopener noreferrer" class="paper-title">Influence of bone-conducted vibration on simulator sickness in virtual reality.</a><br>
-                            Weech, S., <strong>Moon, J.</strong>, & Troje, N. F. (2018). <span class="paper-journal">PLOS ONE</span>, 13(3), e0194137.
+                            Weech, S., <strong>Moon, J.</strong>, &amp; Troje, N. F. (2018). <span class="paper-journal">PLOS ONE</span>, 13(3), e0194137.
                         </li>
                         <li>
                             <a href="https://doi.org/10.1186/s12911-026-03472-7" target="_blank" rel="noopener noreferrer" class="paper-title">A novel algorithm for the continuous determination of individualized intracranial pressure (iICP) thresholds using a multi-window weighted approach.</a><br>
-                            Stein, K. Y., Froese, L., Sainbhi, A. S., Vakitbilir, N., Bergmann, T., Silvaggio, N., Hasan, R., Herath, I., Hayat, M., <strong>Moon, J.</strong>, & Zeiler, F. A. (2026). <span class="paper-journal">BMC Medical Informatics and Decision Making</span>, 26(1), 180.
+                            Stein, K. Y., Froese, L., Sainbhi, A. S., Vakitbilir, N., Bergmann, T., Silvaggio, N., Hasan, R., Herath, I., Hayat, M., <strong>Moon, J.</strong>, &amp; Zeiler, F. A. (2026). <span class="paper-journal">BMC Medical Informatics and Decision Making</span>, 26(1), 180.
                         </li>
                         <li>
                             <a href="https://doi.org/10.1371/journal.pdig.0001349" target="_blank" rel="noopener noreferrer" class="paper-title">Detection of regional disparity in cerebrovascular reactivity using a custom whole brain functional near-infrared spectroscopy based mapping system: A prospective observational study.</a><br>
-                            Sainbhi, A. S., Vakitbilir, N., Bergmann, T., Stein, K. Y., Hasan, R., Silvaggio, N., Herath, I., Hayat, M., <strong>Moon, J.</strong>, & Zeiler, F. A. (2026). <span class="paper-journal">PLOS Digital Health</span>, 5(4), e0001349.
+                            Sainbhi, A. S., Vakitbilir, N., Bergmann, T., Stein, K. Y., Hasan, R., Silvaggio, N., Herath, I., Hayat, M., <strong>Moon, J.</strong>, &amp; Zeiler, F. A. (2026). <span class="paper-journal">PLOS Digital Health</span>, 5(4), e0001349.
                         </li>
                         <li>
                             <a href="https://doi.org/10.3390/bioengineering12070682" target="_blank" rel="noopener noreferrer" class="paper-title">Time-Series Autoregressive Models for Point and Interval Forecasting of Raw and Derived Commercial Near-Infrared Spectroscopy Measures: An Exploratory Cranial Trauma and Healthy Control Analysis.</a><br>
-                            Sainbhi, A. S., Froese, L., Stein, K. Y., Vakitbilir, N., Hasan, R., Gomez, A., Bergmann, T., Silvaggio, N., Hayat, M., <strong>Moon, J.</strong>, & Zeiler, F. A. (2025). <span class="paper-journal">Bioengineering</span>, 12(7), 682.
+                            Sainbhi, A. S., Froese, L., Stein, K. Y., Vakitbilir, N., Hasan, R., Gomez, A., Bergmann, T., Silvaggio, N., Hayat, M., <strong>Moon, J.</strong>, &amp; Zeiler, F. A. (2025). <span class="paper-journal">Bioengineering</span>, 12(7), 682.
                         </li>
                         <li>
                             <a href="https://doi.org/10.3389/fnins.2021.531915" target="_blank" rel="noopener noreferrer" class="paper-title">Neurophysiological Synchrony Between Children With Severe Physical Disabilities and Their Parents During Music Therapy.</a><br>
-                            Samadani, A., Kim, S., <strong>Moon, J.</strong>, Kang, K., & Chau, T. (2021). <span class="paper-journal">Frontiers in Neuroscience</span>, 15, 531915.
+                            Samadani, A., Kim, S., <strong>Moon, J.</strong>, Kang, K., &amp; Chau, T. (2021). <span class="paper-journal">Frontiers in Neuroscience</span>, 15, 531915.
                         </li>
                     </ul>
                 </div>
 
-                <div class="pub-category">
-                    <h3>Conference Presentations & Abstracts</h3>
-                    <ul class="publications-list">
+                <div class="pub-section">
+                    <h3>Conference Presentations &amp; Abstracts</h3>
+                    <ul class="pub-list">
                         <li>
                             <span class="paper-title">Continuous Real-Time Tracking of Physiologic Stability and Dose-Response via Standard Bedside Monitoring (Poster).</span><br>
-                            <strong>Moon, J.</strong>, & Zeiler, F. A. (2026). <em>Neurocritical Care Society Annual Meeting</em>, Seattle, WA.
+                            <strong>Moon, J.</strong>, &amp; Zeiler, F. A. (2026). <span class="paper-journal">Neurocritical Care Society Annual Meeting</span>, Seattle, WA.
                         </li>
                         <li>
                             <span class="paper-title">Integrated Platform for High-Fidelity Taxonomic Artifact Annotation in Continuous Neuromonitoring Data (Poster).</span><br>
-                            <strong>Moon, J.</strong>, Bergmann, T., & Zeiler, F. A. (2026). <em>Neurocritical Care Society Annual Meeting</em>, Seattle, WA.
+                            <strong>Moon, J.</strong>, Bergmann, T., &amp; Zeiler, F. A. (2026). <span class="paper-journal">Neurocritical Care Society Annual Meeting</span>, Seattle, WA.
                         </li>
                         <li>
                             <span class="paper-title">Exploring the Temporal Statistical Relationship Between Regional Oxygen Saturation and Invasively Obtained Intracranial Pressure (Poster).</span><br>
-                            Silvaggio, N., Stein, K. Y., Coldwell, M., Roca, V., Sainbhi, A. S., Herath, I., Bergmann, T., Hasan, R., Hayat, M., <strong>Moon, J.</strong>, & Zeiler, F. A. (2026). <em>Neurocritical Care Society Annual Meeting</em>, Seattle, WA.
+                            Silvaggio, N., Stein, K. Y., Coldwell, M., Roca, V., Sainbhi, A. S., Herath, I., Bergmann, T., Hasan, R., Hayat, M., <strong>Moon, J.</strong>, &amp; Zeiler, F. A. (2026). <span class="paper-journal">Neurocritical Care Society Annual Meeting</span>, Seattle, WA.
                         </li>
                         <li>
                             <span class="paper-title">Incidence and Morphological Classification of Artifacts in High-Frequency Pressure-Flow and Oximetry Physiological Signals in Biomechanical Neural Injury: An Exploratory Analysis (Poster).</span><br>
-                            Bergmann, T., <strong>Moon, J.</strong>, Nemoga-Stout, X., Buchel, A., Hasan, R., Vakitbilir, N., Herath, I., Sainbhi, A. S., Stein, K. Y., Silvaggio, N., Hayat, M., & Zeiler, F. A. (2026). <em>Neurocritical Care Society Annual Meeting</em>, Seattle, WA.
+                            Bergmann, T., <strong>Moon, J.</strong>, Nemoga-Stout, X., Buchel, A., Hasan, R., Vakitbilir, N., Herath, I., Sainbhi, A. S., Stein, K. Y., Silvaggio, N., Hayat, M., &amp; Zeiler, F. A. (2026). <span class="paper-journal">Neurocritical Care Society Annual Meeting</span>, Seattle, WA.
                         </li>
                     </ul>
                 </div>
 
-                <div class="pub-category">
-                    <h3>Preprints & Working Manuscripts</h3>
-                    <ul class="publications-list">
+                <div class="pub-section">
+                    <h3>Preprints &amp; Working Manuscripts</h3>
+                    <ul class="pub-list">
                         <li>
                             <a href="https://doi.org/10.2139/ssrn.6627305" target="_blank" rel="noopener noreferrer" class="paper-title">Device-Agnostic Camera-Based System for Real-Time Extraction of ICU Bedside Device Data.</a><br>
-                            Hayat, M., Roca, V., Movshovich, M., Herath, I., Hasan, R., Sainbhi, A. S., Stein, K., Vakitbilir, N., Silvaggio, N., Bergmann, T., <strong>Moon, J.</strong>, Froese, L., & Zeiler, F. (2026). <span class="paper-journal">SSRN Preprint</span>.
+                            Hayat, M., Roca, V., Movshovich, M., Herath, I., Hasan, R., Sainbhi, A. S., Stein, K., Vakitbilir, N., Silvaggio, N., Bergmann, T., <strong>Moon, J.</strong>, Froese, L., &amp; Zeiler, F. (2026). <span class="paper-journal">SSRN Preprint</span>.
                         </li>
                     </ul>
                 </div>
             </section>
 
-            <section id="awards">
-                <h2>Selected Awards & Fellowships</h2>
-                <ul class="awards-list">
-                    <li class="award-item">
-                        <span class="award-title">Lab-to-Market (L2M) Validate Program (Mitacs Business Strategic Internship)</span>
-                        <span class="award-year">2026</span>
-                    </li>
-                    <li class="award-item">
-                        <span class="award-title">James F. Crothers Fellowship for Peripheral Nerve Damage</span>
-                        <span class="award-year">2021&ndash;2022</span>
-                    </li>
-                    <li class="award-item">
-                        <span class="award-title">Whipper-Watson Graduate Research Scholarship Award</span>
-                        <span class="award-year">2021&ndash;2022</span>
-                    </li>
-                    <li class="award-item">
-                        <span class="award-title">Toronto Rehabilitation Institute Scholarship</span>
-                        <span class="award-year">2018&ndash;2022</span>
-                    </li>
-                    <li class="award-item">
-                        <span class="award-title">Institute for Technology in Healthcare Thesis Award</span>
-                        <span class="award-year">2020</span>
-                    </li>
-                    <li class="award-item">
-                        <span class="award-title">KITE-Toronto Rehabilitation Research Training Award</span>
-                        <span class="award-year">2019</span>
-                    </li>
-                    <li class="award-item">
-                        <span class="award-title">Margaret & Howard Gamble Grant - Cerebral Palsy</span>
-                        <span class="award-year">2018</span>
-                    </li>
-                    <li class="award-item">
-                        <span class="award-title">Lee Kyung-Suk Scholarship - AKCSE</span>
-                        <span class="award-year">2018</span>
-                    </li>
-                </ul>
+            <section class="card" id="awards">
+                <h2>Selected Awards &amp; Fellowships</h2>
+                <div class="award-item">
+                    <span>Lab-to-Market (L2M) Validate Program (Mitacs Business Strategic Internship)</span>
+                    <span class="award-year">2026</span>
+                </div>
+                <div class="award-item">
+                    <span>James F. Crothers Fellowship for Peripheral Nerve Damage</span>
+                    <span class="award-year">2021 to 2022</span>
+                </div>
+                <div class="award-item">
+                    <span>Whipper-Watson Graduate Research Scholarship Award</span>
+                    <span class="award-year">2021 to 2022</span>
+                </div>
+                <div class="award-item">
+                    <span>Toronto Rehabilitation Institute Scholarship</span>
+                    <span class="award-year">2018 to 2022</span>
+                </div>
+                <div class="award-item">
+                    <span>Institute for Technology in Healthcare Thesis Award</span>
+                    <span class="award-year">2020</span>
+                </div>
+                <div class="award-item">
+                    <span>KITE-Toronto Rehabilitation Research Training Award</span>
+                    <span class="award-year">2019</span>
+                </div>
+                <div class="award-item">
+                    <span>Margaret &amp; Howard Gamble Grant - Cerebral Palsy</span>
+                    <span class="award-year">2018</span>
+                </div>
+                <div class="award-item">
+                    <span>Lee Kyung-Suk Scholarship - AKCSE</span>
+                    <span class="award-year">2018</span>
+                </div>
             </section>
-        
         </main>
 
         <script>
-            // Protects email from basic scrapers by constructing the mailto link on click
             document.getElementById('contact-link').addEventListener('click', function(e) {
                 e.preventDefault();
                 const user = this.getAttribute('data-user');
