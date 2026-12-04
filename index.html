@@ -415,7 +415,8 @@
                     <p class="subtitle">Applied Scientist | Biosignals, Neural Decoding &amp; Algorithm Validation</p>
                     <div class="bio">
                         <p>I work on messy physiological signals and clinical data, building practical algorithms and tools that hold up outside clean lab datasets. My background spans neuro-ICU waveforms, EEG and brain-computer interfaces, medical imaging under data limits, and technical advisory.</p>
-                        <p>Across hospital R&amp;D, commercial neurotech, early-stage prototyping, and consulting, I focus on signal reliability, honest validation, and clear choices about what works in real practice.</p>
+                        <p>Across hospital R&amp;D, commercial neurotech, early-stage prototyping, and consulting, I focus on model/algorithm reliability in data and compute-scarce conditions.</p>
+                        <!-- <p>Across hospital R&amp;D, commercial neurotech, early-stage prototyping, and consulting, I focus on model/algorithm reliability in data and compute-scarce conditions.</p> -->
                     </div>
                     <div class="tags-wrap" aria-label="Key areas">
                         <span class="tag-pill">Biosignal algorithms</span>
@@ -454,7 +455,9 @@
                         <span class="role-period">Mar 2025 to Present</span>
                     </div>
                     <p class="role-org">University of Manitoba, Health Sciences Centre (Section of Neurosurgery), Winnipeg, MB</p>
-                    <p class="role-story">Working inside a neurosurgery group means dealing with continuous, artifact-heavy ICU waveforms where signal dropouts, baseline shifts, and clinical context shape every model decision. I build standardized ingestion and quality-control pipelines across roughly 34,000 hours of 100 Hz multimodal TBI data, maintain standalone annotation software used by clinicians and researchers to label events quickly, and develop a low-compute probabilistic detector for tracking physiological state and lead time. I also co-mentor graduate and undergraduate students, support IP filings, and talk with clinicians and medtech teams about where tools fit in practice.</p>
+                    <p class="role-story">Multimodal neuro-ICU waveform infrastructure (100 Hz ICP, ABP, NIRS, EEG); real-time probabilistic state tracking; clinical event annotation at scale (>80,000 events).</p>
+                    <p class="role-story">Co-inventor on patent-pending anomaly detector &amp; CIPO-copyrighted clinical annotation software (SPARC).</p>
+                    <p class="role-story">Funded by Mitacs (Lab-to-Market &amp; Business Strategy Internship); clinical translation across 36 stakeholders.</p>
                 </article>
 
                 <article class="role-block">
@@ -463,7 +466,7 @@
                         <span class="role-period">Nov 2023 to Mar 2025</span>
                     </div>
                     <p class="role-org">Datumology (North Forge Incubator), Winnipeg, MB</p>
-                    <p class="role-story">I started Datumology to test data-efficient and probabilistic methods when labeled medical data is scarce and imaging conditions shift. Rather than stopping at benchmark numbers, I looked closely at augmentation trade-offs, noise perturbations, and how models behave away from clean test sets. Customer and clinical conversations helped clarify where the work had real traction, leading to moving core IP into clinical R&amp;D at the University of Manitoba.</p>
+                    <p class="role-story">Probabilistic data augmentation, zero-shot anomaly detection, and out-of-distribution robustness for data-scarce brain CT; core IP transitioned to clinical R&amp;D at the University of Manitoba.</p>
                 </article>
 
                 <article class="role-block">
@@ -472,7 +475,7 @@
                         <span class="role-period">Feb 2022 to Sep 2023</span>
                     </div>
                     <p class="role-org">NeuroCatch, Health Tech Connex, Surrey, BC (Remote)</p>
-                    <p class="role-story">Working on a cleared EEG Software as a Medical Device showed how shifting reference frames and signal non-stationarity can quietly degrade accuracy across cohorts. Much of my work went into tracing why detection broke down, turning ERP scoring criteria into repeatable evaluation checks, auditing validation setups for circular assumptions or ground-truth flaws, and writing clear technical risk reports so the team could fix underlying issues.</p>
+                    <p class="role-story">Cross-cohort signal reliability, deterministic ERP evaluation pipelines (P300, N100, N400), and validation auditing for an FDA/Health Canada-cleared EEG Software as a Medical Device.</p>
                 </article>
 
                 <article class="role-block">
@@ -481,7 +484,7 @@
                         <span class="role-period">Jan 2021 to Nov 2023</span>
                     </div>
                     <p class="role-org">Independent Technical Consulting, Remote</p>
-                    <p class="role-story">For strategy and product teams, including McKinsey &amp; Co., De:Mind, and Card79, I helped separate realistic biosignal and neurotech capabilities from optimistic roadmaps. That meant explaining sensor noise, signal quality limits, and validation hurdles plainly so teams could judge technical bottlenecks and commercial fit without surprises.</p>
+                    <p class="role-story">Technical due diligence on biosignal feasibility, sensor noise limits, and validation risk for strategy and neurotech teams including McKinsey &amp; Co., De:Mind, and Card79.</p>
                 </article>
 
                 <article class="role-block">
@@ -490,7 +493,7 @@
                         <span class="role-period">Sep 2017 to Sep 2022</span>
                     </div>
                     <p class="role-org">University of Toronto &amp; Holland Bloorview Kids Rehabilitation Hospital, Toronto, ON</p>
-                    <p class="role-story">My doctoral research focused on brain-computer interfaces where long calibration sessions and noisy EEG make standard systems hard to use. I designed lower-burden paradigms to improve signal quality under limited data and built closed-loop pipelines spanning preprocessing, spatial filtering, and classification to test performance under live feedback rather than offline alone.</p>
+                    <p class="role-story">Real-time closed-loop EEG brain-computer interfaces; xDAWN spatial filtering and Riemannian classification; low-burden passive paradigms for limited-data neural decoding.</p>
                 </article>
             </section>
 
@@ -503,7 +506,11 @@
                     <ul class="pub-list">
                         <li>
                             <span class="paper-title">Probabilistic Signal Anomaly Detector (DASL Framework) &amp; Spatiotemporally Agnostic Research Canvas (SPARC).</span><br>
-                            <strong>Moon, J.</strong>, &amp; <strong>Zeiler, F. A.</strong> (2026). <span class="paper-journal">US Provisional Patent Application No. 64/158,894 &amp; CIPO Software Copyright Registration No. 1248739</span> (Disclosed to University of Manitoba Technology Transfer Office).
+                            <strong>Moon, J.</strong>, &amp; <strong>Zeiler, F. A.</strong> (2026). <span class="paper-journal">U.S. Provisional Patent Application No. 64/158,894</span> (Disclosed to University of Manitoba Technology Transfer Office).
+                        </li>
+                        <li>
+                            <span class="paper-title">SPARC: Spatiotemporally Agnostic Research Canvas.</span><br>
+                            <strong>Moon, J.</strong>, &amp; <strong>Zeiler, F. A.</strong> (2026). <span class="paper-journal">Canadian Intellectual Property Office (CIPO) Software Copyright Registration No. 1248739</span>.
                         </li>
                     </ul>
                 </div>
